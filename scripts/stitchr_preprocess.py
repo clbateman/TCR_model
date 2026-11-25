@@ -43,12 +43,27 @@ class StitchrPreprocess:
         # Map alternative column names to the standard names Stitchr expects.
         column_mapping = {
             "CDR3_alpha": "TRA_CDR3",
+            "CDR3A": "TRA_CDR3",
+            "CDR3a": "TRA_CDR3",
+            "CDR3b": "TRB_CDR3",
+            "cdr3a": "TRA_CDR3",
+            "cdr3b": "TRB_CDR3",
+            "cdr3_a": "TRA_CDR3",
+            "cdr3_b": "TRB_CDR3",
+            "cdr3_alpha": "TRA_CDR3",
+            "cdr3_beta": "TRB_CDR3",
+            "CDR3_ALPHA": "TRA_CDR3",
+            "CDR3_BETA": "TRB_CDR3",
+            "CDR3_A": "TRA_CDR3",
+            "CDR3_B": "TRB_CDR3",
+            "cdr3_A": "TRA_CDR3",
+            "cdr3_B": "TRB_CDR3",
+            "CDR3B": "TRB_CDR3",
             "CDR3_beta": "TRB_CDR3",
             "V_alpha": "TRAV",
             "J_alpha": "TRAJ",
             "V_beta": "TRBV",
-            "J_beta": "TRBJ",
-        }
+            "J_beta": "TRBJ"}
 
         for source, target in column_mapping.items():
             if source in self.data.columns and target not in self.data.columns:
@@ -64,7 +79,7 @@ class StitchrPreprocess:
         for col in required_tcr_columns:
             if col not in self.data.columns:
                 self.data[col] = np.nan
-        # ---------------------------------------------------------
+        #     --------------------------------------------
 
         # If TCR_name not present increment a number 
         if 'TCR_name' not in self.data.columns:
