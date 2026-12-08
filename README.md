@@ -1,4 +1,9 @@
 # TCR_model
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-Bash-4EAA25?logo=gnubash&logoColor=white)
+![Stitchr](https://img.shields.io/badge/TCR_assembly-Stitchr-7B68EE)
+![tFold](https://img.shields.io/badge/Structure_prediction-tFold-008080)
+
 Creates models of TCRs in PDB format from CDR3 sequences and V/J names or sequences using stitchr and tfold.
 
 ### **PIPELINE**
